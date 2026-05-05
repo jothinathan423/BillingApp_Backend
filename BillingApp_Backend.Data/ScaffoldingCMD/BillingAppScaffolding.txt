@@ -1,0 +1,5 @@
+DBContext scaffolding command
+
+1)Billing App
+
+Scaffold-DbContext -Connection "Data Source=DESKTOP-52Q6MDM;Initial Catalog=BillingApp;User ID=Thiru;Password=Thiru$@123@$;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False" Microsoft.EntityFrameworkCore.SqlServer -f -OutputDir "Models" -ContextDir "Database"
